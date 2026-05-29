@@ -1,0 +1,13 @@
+{
+  "name": "wdiff-viewer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Word-level diff viewer for short text files.",
+  "author": "Gavin Wallace",
+  "license": "MIT",
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/diff.ts && node --experimental-strip-types --check src/cli.ts && node --experimental-strip-types --check tests/diff.test.ts",
+    "test": "node --test --experimental-strip-types tests/diff.test.ts"
+  }
+}
